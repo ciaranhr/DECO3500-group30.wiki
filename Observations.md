@@ -1,6 +1,5 @@
 # Agnes, QAG, 4/9
 
-***
 * Pair/ couple - 1 leads the other around, read the info tag together
 * Younger people tend to have their phones out
 * Lady sketching
