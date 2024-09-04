@@ -18,5 +18,6 @@
 * Reading labels/ information
 * Looking out window at fountains - lizard on ledge 
 * Sitting on bench together to discuss artwork
+* No one scanned QR codes or used screens
 ![0BCAA485-703C-45BB-A3F1-BFD7BBA82483_1_102_o](https://github.com/user-attachments/assets/cfcb6262-00f1-494e-80d5-387c196cf8fc)
 ![4CEB7703-BFC0-44E3-8E30-82E01784D5B0_1_102_o](https://github.com/user-attachments/assets/000fc99c-6069-4fbb-8ae2-3d8a5cd26b6b)
