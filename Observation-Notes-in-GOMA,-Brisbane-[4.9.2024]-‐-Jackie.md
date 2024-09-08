@@ -21,6 +21,7 @@
 * GOMA saved the majority of its area from paid events while removing normal art pieces and technology equipment from free visitors. 
 
 ![IMG_3281](https://github.com/user-attachments/assets/2f13958e-828e-45dd-900a-13cc2c5e1a22)
+Figure 1. Visitors were interested in audio devices other than visual attractions solely. 
 
 ![IMG_3278](https://github.com/user-attachments/assets/fb15420a-2d52-4c06-88cc-ae0f23adf41f)
 
