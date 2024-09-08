@@ -24,16 +24,20 @@
 Figure 1. Visitors were interested in audio devices other than visual attractions solely. 
 
 ![IMG_3278](https://github.com/user-attachments/assets/fb15420a-2d52-4c06-88cc-ae0f23adf41f)
+Figure 2. The description notes on the wall stacked together and no number sequence.
 
 ![IMG_3277](https://github.com/user-attachments/assets/d401a5f8-c41e-4f13-ab62-2d585f797fa7)
+Figure 3. Visitors tend to look at artworks first then read the description notes after they found out interesting.
 
 ![IMG_3276](https://github.com/user-attachments/assets/24821509-4ada-43f0-b113-128f8c119084)
+FIgure 4. Artworks with technology but lack of explanation.
 
 ![IMG_3275](https://github.com/user-attachments/assets/8b322801-09b2-4f77-a930-8416fff67d49)
+Figure 5. Touch screen only available for art museum visiting direction.
 
 ![IMG_3280](https://github.com/user-attachments/assets/f0e8ea81-36e3-467b-bba5-c37afda589d5)
+Figure 6. Projectors and quiet rooms settings mostly are wasted and lack of attraction among visitors. 
 
-![IMG_3279](https://github.com/user-attachments/assets/7bd6a0b0-14da-41cf-90b9-2b5a064a8540)
 
 
 
