@@ -24,4 +24,7 @@ lady: it was just such an impressive display here have a look at some of the exh
 man: and the blurbs, like the ones here would've covered this much of the wall *gestures to wall* and people would come in and take so much time. We were talking to a lady who was staffing the exhibit about it and she talked about seeing people come in at the start of the day and be there till the exhibit closed at night.  
 
 *after some more conversation*  
-lady: It really was just fantastic. *mans name* just quickly I'd love to go back and have another look at his works after watching that.  
+lady: It really was just fantastic. *mans name* just quickly I'd love to go back and have another look at his works after watching that. 
+
+## Agnes Interview 1
+ 
