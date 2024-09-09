@@ -51,6 +51,8 @@ An engaging, well-curated exhibit with clear, insightful descriptions. I also ap
 One bad experience I had was when an exhibit was so crowded that I couldn’t properly view any of the artwork. The noise level was also high, making it hard to concentrate. On top of that, the descriptions of the art were very brief, so I left feeling like I hadn’t learned anything.
 
 
+
+
 Potential Idea
 
 Social and Collaborative Engagement
