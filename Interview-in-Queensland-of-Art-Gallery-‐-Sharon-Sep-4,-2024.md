@@ -36,3 +36,9 @@ An engaging, well-curated exhibit with clear, insightful descriptions. I also ap
 
 * Tell me about a bad experience you’ve had in an art museum.
 One bad experience I had was when an exhibit was so crowded that I couldn’t properly view any of the artwork. The noise level was also high, making it hard to concentrate. On top of that, the descriptions of the art were very brief, so I left feeling like I hadn’t learned anything.
+
+
+Potential Idea
+Social and Collaborative Engagement
+Insight: Visitors enjoy discussing artwork with others, and this social aspect enhances their experience. People are naturally inclined to share interpretations, opinions, and feelings about art.
+Opportunity: Museums could foster more social interaction through guided tours, group discussions, or even digital apps that enable real-time social sharing of thoughts about specific pieces.
