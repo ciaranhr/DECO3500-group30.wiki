@@ -9,6 +9,15 @@ The following are interviews conducted with users that visit art museums.
 * [Interview 6](#Interview-6)
 * [Interview 7](#Interview-7)
 
+# Insights
+* Discussing with companions 
+* Enjoying an immersive experience
+* Visitors want reflective spaces
+* Exposure to different perspectives
+* Visitors enjoy taking photos
+* Visitors want more information on the artwork they are viewing
+* Artwork should be the main focus
+
 # Interview 1
 **Conducted by:** Jackie Xu
 
