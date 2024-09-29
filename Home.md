@@ -4,6 +4,7 @@ Welcome to the Sightseer Wiki!
 
 This wiki documents our work on our Design Prototype project for DECO3500. It covers our research, design process, outcomes and action items. 
 
+Look through the contents sidebar for our work. → 
 
 # Team Members
 **Ciaran Huang-Ryan** **|** _Bachelors of Science (Computer Science)_ **|** [s4531076@uq.edu.au](mailto:s4531076@uq.edu.au)
