@@ -1,5 +1,5 @@
-**Scenario 1**
-<br>
+# Scenario 1
+
 Dan is a university student who has decided to check out the new exhibit at QAGOMA. He's going with his friend Stephen, who is excited to see the exhibit.
 When they get to the art museum they buy tickets for the exhibition. When they get to the start, they see that there's a new AR app for the exhibit that will show them more information about the artwork. They both download the app as they want to get the full experience of the exhibit. As they both are interested in different artworks they go their separate ways.
 When Dan get to the first artwork he see a lot of people crowding around it. He can't read the information card so he decides to use the app instead. He scan it and it identifies the artwork.
