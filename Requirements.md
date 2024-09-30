@@ -30,3 +30,8 @@ Our design opportunity focuses on allowing users to learn more about the artwork
 **Understanding different perspectives**
 * "It’s also relaxing and gives me a chance to see things from different perspectives, especially when art uses new technologies or experimental forms." [User Interview 2](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Interviews#interview-2)
 * "Exhibitions that challenge my thinking or allow me to see the creative process of the artist are the most rewarding." [User Interview 1](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Interviews#interview-1)
+
+**Artwork focused**
+* "I just don't think art needs anything extra, like, you miss the beauty when you try to make it big." [User Interview 6](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Interviews#interview-6)
+* A notable pattern was visitors walking through several pieces quickly before returning to specific works that had previously triggered their curiosity. [Observation 3](https://github.com/ciaranhr/DECO3500-group30/wiki/Observations#observation-3)
+* "sometimes I just like to walk around the museum without looking at my phone." [Testing 1](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-1#test-1)
