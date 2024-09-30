@@ -139,7 +139,7 @@ Maybe some more fun elements, it’s informational but it would cool if there wa
 # Test 2
 **1.	Could you please scan an artwork.**
 
-I think if I want to scan, I need to press the camera button
+”I think if I want to scan, I need to press the camera button.”
 
 **2.	Could you please take a look at the visual composition of the scanned artwork.**
 
