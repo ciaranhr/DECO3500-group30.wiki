@@ -7,7 +7,8 @@ User testing was run using the low fidelity prototype.
 # Insights
 * Artwork should be the focus
 * Visual presentation of information is liked
-
+* Error prevention and explanations are needed
+* A feature for museum navigation would be helpful
 
 # Testing Protocol
 **Aim:**
