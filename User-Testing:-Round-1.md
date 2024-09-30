@@ -2,6 +2,7 @@
 User testing was run using the low fidelity prototype.
 
 * [Test 1](#Test-1)
+* [Test 2](#Test-2)
 
 # Insights
 * Artwork should be the focus
