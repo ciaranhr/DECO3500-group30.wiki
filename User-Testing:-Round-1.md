@@ -135,3 +135,52 @@ Maybe, maybe not. It does provide more information, but sometimes I just like to
 Maybe some more fun elements, it’s informational but it would cool if there was something fun, not necessarily a game, but something that makes me want to use the app.
 
 
+# Test 2
+**1.	Could you please scan an artwork.**
+
+I think if I want to scan, I need to press the camera button
+
+**2.	Could you please take a look at the visual composition of the scanned artwork.**
+
+”I think I will press decomposition button and press on the hand icon to look the details, oh I found that if I press the artwork, different details will come out, maybe it will be better to have some hint icon on the different part of artwork to see various decomposition details.”
+
+**3.	Now take a look at the colour scheme.**
+
+“Wow so this colour scheme came from this artwork. I think it is a cool function for people working in art field to see the all colour use, for normal people it is also interesting to know the colour use.”
+
+**4.	Could you share the artwork with a friend. **
+
+“I am going to share this artwork to my friend, but I’m not sure what is the icon with a arrow is doing for, is it means that I can only share with the friends who is in this art museum? Or I can share to other friends who is not here?”
+
+
+**5.	Could you tell me which artwork/area is currently the most popular?**
+
+“So now I think the most popular area is the middle building because the area is super red, it’s a heap map so that’s why.”
+
+
+**Debrief**
+
+Thanks for completing the tasks! Now I’d like you to answer some debrief questions.
+
+
+**1.	Was there anything you felt you struggled with?**
+
+It could be a bit difficult for people who never used AR app before. It might be helpful to add some instructions when open the app at the first time.
+
+**2.	Did you learn more about the artwork?**
+
+Absolutely. It is informative and help me understand the artwork more. 
+
+**3.	Which feature did you like the most? Why?**
+
+Decomposition. The feature provides further detail of the artwork that I never thought of if I just look at it myself. 
+
+**4.	Were there any you disliked or don’t think you would use?**
+
+The current features in the app are pretty cool and I love them so much.
+
+**5.	Do you have any suggestions for further features or improvements?**
+
+One of the feature that would be useful for me is the navigation because I always get lost in a museum. I wish there is a feature that can lead me to the artwork when I click on the artwork icon on the screen, and the app can show me the direction until I find it. Alternatively, a map showing my location, the location of the artwork and the route to the artwork could be helpful.
+
+
