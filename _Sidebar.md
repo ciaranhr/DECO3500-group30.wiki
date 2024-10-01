@@ -2,9 +2,14 @@
 
 * [Home](https://github.com/ciaranhr/DECO3500-group30/wiki)
 
-# Requirements
+# Documentation
+* [Design Process Overview](https://github.com/ciaranhr/DECO3500-group30/wiki/Design-Process-Overview)
+* [4a. Stand Up One](https://github.com/ciaranhr/DECO3500-group30/wiki/4a.-Design-Prototype:-Stand%E2%80%90up-One)
+* [4b. Stand Up Two](https://github.com/ciaranhr/DECO3500-group30/wiki/4b.-Design-Prototype:-Stand%E2%80%90up-Two)
 
-* [Requirements](https://github.com/ciaranhr/DECO3500-group30/wiki/Requirements)
+# Design Requirements
+
+* [Design Requirements](https://github.com/ciaranhr/DECO3500-group30/wiki/Requirements)
 
 # Design Process
 * [Literature](https://github.com/ciaranhr/DECO3500-group30/wiki/Literature)
@@ -14,3 +19,5 @@
 * [Storyboards](https://github.com/ciaranhr/DECO3500-group30/wiki/Storyboard)
 * [Low Fidelity Prototype](https://github.com/ciaranhr/DECO3500-group30/wiki/Low-Fidelity-Prototype)
 * [User Testing: Round 1](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-1)
+
+
