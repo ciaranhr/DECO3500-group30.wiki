@@ -4,6 +4,7 @@
 
 # Documentation
 * [Design Process Overview](https://github.com/ciaranhr/DECO3500-group30/wiki/Design-Process-Overview)
+* [Ethical Considerations](https://github.com/ciaranhr/DECO3500-group30/wiki/Ethical-Considerations)
 * [4a. Stand Up One](https://github.com/ciaranhr/DECO3500-group30/wiki/4a.-Design-Prototype:-Stand%E2%80%90up-One)
 * [4b. Stand Up Two](https://github.com/ciaranhr/DECO3500-group30/wiki/4b.-Design-Prototype:-Stand%E2%80%90up-Two)
 
