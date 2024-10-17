@@ -9,7 +9,7 @@ Target Audience:
 - art enthusiasts who want to engage with artwork in innovative ways.
 
 Key Features:
-- Artwork decomposition
+- Artwork decomposition 
 - Colour scheme generation
 - 3D object rendering (ball): Social sharing and interaction with location data
 
