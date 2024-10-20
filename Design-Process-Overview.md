@@ -16,8 +16,10 @@
 
 # Summary
 ## Domain
+Enhancing the art museum experience through interactive user-led activities.
 
 ## Problem Space
+Our problem space focuses on allowing users to learn more about the artwork they are viewing, allowing for a deeper connection with the artwork and more opportunities for discussion and sharing with companions.
 
 ## Project Introduction
 
