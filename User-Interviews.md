@@ -18,7 +18,6 @@ The following are interviews conducted with users that visit art museums.
 * Visitors want more information on the artwork they are viewing
 * Artwork should be the main focus
 
-# Insights
 
 # Interview 1
 **Conducted by:** Jackie Xu
