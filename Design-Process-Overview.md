@@ -9,6 +9,9 @@
 ![Social and Mobile Flyer](https://github.com/user-attachments/assets/26b11712-ec56-4182-83ab-807f96bdc1b6)
 > Social and Mobile Flyer
 
+[![Another View](https://github.com/user-attachments/assets/28d31578-4be8-43c4-b472-83da39829f68)](https://drive.google.com/file/d/1ISD2HqIUpZ9XGWkzqZ_7iS5E2Vyx1oz4/view?usp=sharing)
+> Project Video
+
 # Prototype Link
 [Link to Prototype](https://github.com/ciaranhr/DECO3500-group30)
 
