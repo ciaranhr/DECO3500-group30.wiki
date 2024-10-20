@@ -24,3 +24,5 @@
 * [User Testing: Round 2](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-2)
 * [4c. Tradeshow](https://github.com/ciaranhr/DECO3500-group30/wiki/4c.-Tradeshow)
 
+# Future Direction
+* [Future Direction](https://github.com/ciaranhr/DECO3500-group30/wiki/Future-Direction)
