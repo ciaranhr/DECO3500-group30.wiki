@@ -1,9 +1,13 @@
-# Conference poster & Promotional Material
+# Conference Poster & Promotional Material
 ![DECO3500_Poster](https://github.com/user-attachments/assets/8df1c33a-05c4-4af0-9610-d264932af396)
+> Conference Poster
+
 ![1](https://github.com/user-attachments/assets/c163244f-5cd4-4e3d-9115-040c2e3a1f2a)
 ![2](https://github.com/user-attachments/assets/04b5dd1e-e390-4714-adcf-fe3425615daa)
-![Social and Mobile Flyer](https://github.com/user-attachments/assets/26b11712-ec56-4182-83ab-807f96bdc1b6)
+> Project Introduction Brochure 
 
+![Social and Mobile Flyer](https://github.com/user-attachments/assets/26b11712-ec56-4182-83ab-807f96bdc1b6)
+> Social and Mobile Flyer
 
 # Prototype Link
 
