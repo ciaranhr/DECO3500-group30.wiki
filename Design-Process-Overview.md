@@ -46,10 +46,14 @@ Engaging way to share artwork by creating a 3D ball out of the artwork and throw
 ## Research & Concept Development
 <img width="1222" alt="Screenshot 2024-10-17 at 16 03 17" src="https://github.com/user-attachments/assets/636a4d24-dd00-4473-81c4-7ddd6bf4fc7e">
 
-- User Research: Summarize findings from user research related to how people engage with art and AR technology in museums. Identify key pain points and desires that the app addresses.
-- Technical Research: Unity for AR development, Lens Studio rendering technologies, networking for sharing objects, and image analysis for artwork decomposition.
-- Artistic Decomposition and Colour Scheme Generation: Define what artwork decomposition means in your app. 
-Discuss how the camera captures the artwork, how the app analyses and generates a colour palette from the image, and the relevance of this to the user experience.
+User Research: 
+The research focused on how museum visitors engage with art and AR technology, highlighting key preferences and pain points. Visitors expressed a desire for more interactive experiences with the artwork, wanting to engage directly with the pieces rather than passively viewing them. Additionally, many visitors valued the ability to quickly locate friends when separated, emphasizing the importance of social interaction during their museum visit. The app aims to address these needs by offering interactive AR features with artwork and real-time friend location sharing.
+
+Technical Research: 
+The app development involves the use of Unity for AR features, utilizing Lens Studio for advanced rendering capabilities. Networking technologies are employed to enable users to share interactive 3D objects, enhancing collaborative experiences. Image analysis plays a key role in artwork decomposition, allowing the app to break down the visual elements of a piece for deeper user engagement.
+
+Artistic Decomposition and Colour Scheme Generation: 
+Artwork decomposition in the app involves analyzing the visual elements of an artwork, such as shapes, colours, and textures. The app captures the artwork through the camera and then uses image analysis algorithms to break down these elements and generate a unique colour palette. This colour palette is then presented to the user, offering insights into the artwork's composition and style. This feature enriches the user experience by helping visitors better understand the visual language of the art and fostering a deeper appreciation of the artist's techniques. It also enables users to explore the artwork's details in a more hands-on manner, aligning with their desire for interactive engagement.
 
 # Design Process
 
