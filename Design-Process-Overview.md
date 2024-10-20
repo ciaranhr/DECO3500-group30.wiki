@@ -1,3 +1,8 @@
+# Conference poster & Promotional Material
+
+# Prototype Link
+
+# Summary
 <img width="781" alt="Screenshot 2024-10-17 at 16 01 06" src="https://github.com/user-attachments/assets/3dc22295-1410-4cdd-9a7e-01ec707ed6e1">
 
 1. Introduction
@@ -21,7 +26,7 @@ Key Features:
 - Artistic Decomposition and Colour Scheme Generation: Define what artwork decomposition means in your app. 
 Discuss how the camera captures the artwork, how the app analyses and generates a colour palette from the image, and the relevance of this to the user experience.
 
-3. Design Process
+# Design Process
 
 
 Stage 1: Ideation
@@ -56,3 +61,9 @@ Multiplayer Interaction: Explain how the social component works in the final ver
 7. Conclusion
 Summary of Impact: Recap the user benefits of the AR app, focusing on increased engagement with art and the novel experience of social interaction around artwork.
 Future Improvements: Discuss potential future updates, such as adding more advanced image decomposition techniques or expanding social features.
+
+# Roles and Responsibilities
+| Team Member | Ciaran Huang-Ryan | Shyue Iong Agnes Sun | Jingqi Xu | Yung-Hsuan Yeh |
+| -------------| ------------- | ------------- | ------------- | ------------- |
+| Role/s | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Responsibilities | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
