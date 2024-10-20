@@ -21,5 +21,6 @@
 * [Low Fidelity Prototype](https://github.com/ciaranhr/DECO3500-group30/wiki/Low-Fidelity-Prototype)
 * [High Fidelity Prototype](https://github.com/ciaranhr/DECO3500-group30/wiki/High-Fidelty-Prototype)
 * [User Testing: Round 1](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-1)
+* [User Testing: Round 2](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-2)
 
 
