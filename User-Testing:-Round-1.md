@@ -3,6 +3,7 @@ User testing was run using the low fidelity prototype.
 
 * [Test 1](#Test-1)
 * [Test 2](#Test-2)
+* [Test 3](#Test-3)
 
 # Insights
 * Artwork should be the focus
@@ -185,4 +186,49 @@ The current features in the app are pretty cool and I love them so much.
 
 One of the feature that would be useful for me is the navigation because I always get lost in a museum. I wish there is a feature that can lead me to the artwork when I click on the artwork icon on the screen, and the app can show me the direction until I find it. Alternatively, a map showing my location, the location of the artwork and the route to the artwork could be helpful.
 
+# Test 3
+For today’s testing, I’d like you to complete some tasks. Feel free to ask questions if you
+need but try to figure things out by yourself/selves if possible. Please make sure to speak
+aloud any thoughts you have while completing these tasks. achieved. 
 
+1. Could you please scan the artwork.  
+
+achieved.
+
+2. Could you please take a look at the visual composition of the scanned artwork. 
+
+achieved.
+
+3. Now take a look at the colour scheme. 
+
+4. Could you share the artwork with a friend? 
+
+achieved.
+
+5. Could you tell me which area is currently the most popular? 
+
+achieved.
+
+**Debrief**
+
+Thanks for completing the tasks! Now I’d like you to answer some debrief questions.
+
+**1. Was there anything you felt you struggled with?**
+
+The heatmap was not clearly describe the traffic. 
+
+**2. Did you learn more about the artwork?**
+
+Yeah. Sort of. 
+
+**3. Which feature did you like the most? Why?**
+
+The decomposition is nice. I like the golden ratio overlaid on artwork.
+
+**4. Were there any you disliked or don’t think you would use?**
+
+The colour palette thing seemed inappropriate for photo realistically rendered artwork? But maybe I just don’t understand how the palette relates.
+
+**5. Do you have any suggestions for further features or improvements?**
+
+I wish I could see more information about artwork while I am using this app. You could do AR artists painting or sculpting or whatever in the app.
