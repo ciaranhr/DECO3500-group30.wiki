@@ -1,16 +1,16 @@
 # Conference Poster & Promotional Material
-![DECO3500_Poster] (https://github.com/user-attachments/assets/8df1c33a-05c4-4af0-9610-d264932af396)
+![DECO3500_Poster](https://github.com/user-attachments/assets/8df1c33a-05c4-4af0-9610-d264932af396)
 > Conference Poster
 
 ![1](https://github.com/user-attachments/assets/c163244f-5cd4-4e3d-9115-040c2e3a1f2a)
 ![2](https://github.com/user-attachments/assets/04b5dd1e-e390-4714-adcf-fe3425615daa)
 > Project Introduction Brochure 
 
-![Social and Mobile Flyer] (https://github.com/user-attachments/assets/26b11712-ec56-4182-83ab-807f96bdc1b6)
+![Social and Mobile Flyer](https://github.com/user-attachments/assets/26b11712-ec56-4182-83ab-807f96bdc1b6)
 > Social and Mobile Flyer
 
-[![Another View] (https://github.com/user-attachments/assets/28d31578-4be8-43c4-b472-83da39829f68)](https://drive.google.com/file/d/1ISD2HqIUpZ9XGWkzqZ_7iS5E2Vyx1oz4/view?usp=sharing)
-> Project Video
+[![Another View](https://github.com/user-attachments/assets/28d31578-4be8-43c4-b472-83da39829f68)](https://drive.google.com/file/d/1ISD2HqIUpZ9XGWkzqZ_7iS5E2Vyx1oz4/view?usp=sharing)
+> Project Video (Click image to view video)
 
 # Prototype Link
 [Link to Prototype](https://github.com/ciaranhr/DECO3500-group30)
