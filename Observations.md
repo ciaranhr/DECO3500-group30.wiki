@@ -6,7 +6,6 @@ The following are observations conducted with in art museums.
 * [Observation 3](#Observation-3)
 
 # Insights
-**Observation 2**
 
 Engagement with modern and immersive art: Modern, interactive pieces tend to attract the most attention, suggesting that the museum could benefit from more dynamic exhibits that allow for deeper visitor engagement.
 
