@@ -37,6 +37,7 @@ Discuss how the camera captures the artwork, how the app analyses and generates 
 **Stage 2: Wireframing and Prototyping**
 * Wireframe Design: Describe how the app’s user interface (UI) will look at each key stage (e.g., capture screen, color scheme display, 3D object generation, sharing interface). Consider tools like Figma for the high-fidelity prototype.
 * Low-Fidelity Prototyping: Explain the initial prototypes built to test UI/UX flow, focusing on intuitive capture, the rendering process, and how users throw or share the ball.
+
 **Stage 3: User Interaction Design**
 * Camera Integration: Describe how the camera will capture artwork, with considerations for focus, angle, and lighting.
 * Color Scheme Generation: Explain the algorithm or method used to decompose the artwork and extract the dominant colors. Outline how the color scheme is visually represented to the user.
@@ -44,23 +45,27 @@ Discuss how the camera captures the artwork, how the app analyses and generates 
 * Sharing Mechanism and Social Features:
 * Location Info: Explain how location information is integrated into the sharing process, allowing users to know where their friends are in relation to the artwork.
 * Throwing the Ball: Discuss how users can throw the ball to their friends, possibly through gestures or taps on their screen. Include details on how the AR environment will visualize this interaction.
-4. Technical Development
-Platform & Tools: Specify the development environment (e.g., Unity with AR Foundation, networking SDKs for multiplayer functionality, image analysis libraries for color extraction).
-Architecture Design:
+
+**Stage 4: Technical Development**
+* Platform & Tools: Specify the development environment (e.g., Unity with AR Foundation, networking SDKs for multiplayer functionality, image analysis libraries for color extraction).
+* Architecture Design:
 Artwork Decomposition Algorithm: Detail the algorithm or libraries used for image processing to decompose the artwork and generate the color scheme.
-3D Object Creation: Explain how Unity will be used to render the 3D object based on the color scheme.
-Networking and Sharing: Describe the technologies used for sharing the 3D object between users (e.g., Photon PUN for multiplayer interaction, location services for sharing the artwork info and user location).
-Challenges & Solutions: Discuss any technical challenges faced during development, such as latency in AR object sharing or ensuring smooth rendering, and how they were addressed.
-5. Testing & Iteration
-User Testing: Describe how you plan to test the app with users in a museum or art gallery environment. Include feedback collection methods for improving usability and engagement.
-Iteration: Highlight how feedback from user tests was used to refine the app. This might include improving the color generation algorithm, enhancing the ease of throwing the ball, or optimizing location data sharing.
-6. Final Prototype & Implementation
-3D Object Sharing Final Design: Present the final design of how users can share and interact with the 3D object, complete with location and artwork details.
-AR Experience: Describe the final AR experience in detail, from capturing the artwork to seeing the ball interact in the space with friends.
-Multiplayer Interaction: Explain how the social component works in the final version, including location-based sharing, and the feedback users see when they throw or receive the ball.
-7. Conclusion
-Summary of Impact: Recap the user benefits of the AR app, focusing on increased engagement with art and the novel experience of social interaction around artwork.
-Future Improvements: Discuss potential future updates, such as adding more advanced image decomposition techniques or expanding social features.
+* 3D Object Creation: Explain how Unity will be used to render the 3D object based on the color scheme.
+* Networking and Sharing: Describe the technologies used for sharing the 3D object between users (e.g., Photon PUN for multiplayer interaction, location services for sharing the artwork info and user location).
+* Challenges & Solutions: Discuss any technical challenges faced during development, such as latency in AR object sharing or ensuring smooth rendering, and how they were addressed.
+
+**Stage 5: Testing & Iteration**
+* User Testing: Describe how you plan to test the app with users in a museum or art gallery environment. Include feedback collection methods for improving usability and engagement.
+* Iteration: Highlight how feedback from user tests was used to refine the app. This might include improving the color generation algorithm, enhancing the ease of throwing the ball or optimizing location data sharing.
+
+**Stage 6: Final Prototype & Implementation**
+* 3D Object Sharing Final Design: Present the final design of how users can share and interact with the 3D object, complete with location and artwork details.
+* AR Experience: Describe the final AR experience in detail, from capturing the artwork to seeing the ball interact in the space with friends.
+* Multiplayer Interaction: Explain how the social component works in the final version, including location-based sharing, and the feedback users see when they throw or receive the ball.
+
+**Stage 7: Conclusion**
+* Summary of Impact: Recap the user benefits of the AR app, focusing on increased engagement with art and the novel experience of social interaction around artwork.
+* Future Improvements: Discuss potential future updates, such as adding more advanced image decomposition techniques or expanding social features.
 
 # Roles and Responsibilities
 | Team Member | Ciaran Huang-Ryan | Shyue Iong Agnes Sun | Jingqi Xu | Yung-Hsuan Yeh |
