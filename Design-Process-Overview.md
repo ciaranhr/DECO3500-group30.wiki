@@ -91,7 +91,7 @@ Artwork Decomposition Algorithm: Detail the algorithm or libraries used for imag
 * Future Improvements: Discuss potential future updates, such as adding more advanced image decomposition techniques or expanding social features.
 
 # Roles and Responsibilities
-| Team Member | Ciaran Huang-Ryan | Shyue Iong Agnes Sun | Jingqi Xu | Yung-Hsuan Yeh |
+| Team Member | Ciaran Huang-Ryan | Shyue Iong Agnes Sun (Agnes) | Jingqi Xu (Jackie) | Yung-Hsuan Yeh (Sharon) |
 | -------------| ------------- | ------------- | ------------- | ------------- |
 | Responsibilities | Programming, Technical Prototyping implementation  | Conducting user research, prototyping, communication and documentation  | Organise team meetings, prototype design, hardware and Unity implementation  | Creating paper wireframe and mockup, Figma prototype development, documentation  |
 | Role/s | Programming, Github Issue management  | Leader,  user centred design, documentation  | Prototyping, physical computing  | UI/UX design, prototype development  | 
