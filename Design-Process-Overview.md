@@ -29,21 +29,21 @@ Discuss how the camera captures the artwork, how the app analyses and generates 
 # Design Process
 
 
-Stage 1: Ideation
-Conceptualization: Outline the initial concept of allowing users to capture artwork with their phone cameras and generate a color scheme. Explain the idea of creating a 3D object (the ball) from the artwork and adding social interaction capabilities.
+**Stage 1: Ideation**
+* Conceptualization: Outline the initial concept of allowing users to capture artwork with their phone cameras and generate a color scheme. Explain the idea of creating a 3D object (the ball) from the artwork and adding social interaction capabilities.
 
 <img width="1323" alt="Screenshot 2024-10-17 at 16 05 20" src="https://github.com/user-attachments/assets/b3156d2c-5323-41e3-9629-e2dee8a88da1">
 
-Stage 2: Wireframing and Prototyping
-Wireframe Design: Describe how the app’s user interface (UI) will look at each key stage (e.g., capture screen, color scheme display, 3D object generation, sharing interface). Consider tools like Figma for the high-fidelity prototype.
-Low-Fidelity Prototyping: Explain the initial prototypes built to test UI/UX flow, focusing on intuitive capture, the rendering process, and how users throw or share the ball.
-Stage 3: User Interaction Design
-Camera Integration: Describe how the camera will capture artwork, with considerations for focus, angle, and lighting.
-Color Scheme Generation: Explain the algorithm or method used to decompose the artwork and extract the dominant colors. Outline how the color scheme is visually represented to the user.
-3D Object Rendering: Detail how the 3D ball will be generated based on the extracted colors. Mention physics-based interaction, materials, and how the ball’s design relates to the artwork.
-Sharing Mechanism and Social Features:
-Location Info: Explain how location information is integrated into the sharing process, allowing users to know where their friends are in relation to the artwork.
-Throwing the Ball: Discuss how users can throw the ball to their friends, possibly through gestures or taps on their screen. Include details on how the AR environment will visualize this interaction.
+**Stage 2: Wireframing and Prototyping**
+* Wireframe Design: Describe how the app’s user interface (UI) will look at each key stage (e.g., capture screen, color scheme display, 3D object generation, sharing interface). Consider tools like Figma for the high-fidelity prototype.
+* Low-Fidelity Prototyping: Explain the initial prototypes built to test UI/UX flow, focusing on intuitive capture, the rendering process, and how users throw or share the ball.
+**Stage 3: User Interaction Design**
+* Camera Integration: Describe how the camera will capture artwork, with considerations for focus, angle, and lighting.
+* Color Scheme Generation: Explain the algorithm or method used to decompose the artwork and extract the dominant colors. Outline how the color scheme is visually represented to the user.
+* 3D Object Rendering: Detail how the 3D ball will be generated based on the extracted colors. Mention physics-based interaction, materials, and how the ball’s design relates to the artwork.
+* Sharing Mechanism and Social Features:
+* Location Info: Explain how location information is integrated into the sharing process, allowing users to know where their friends are in relation to the artwork.
+* Throwing the Ball: Discuss how users can throw the ball to their friends, possibly through gestures or taps on their screen. Include details on how the AR environment will visualize this interaction.
 4. Technical Development
 Platform & Tools: Specify the development environment (e.g., Unity with AR Foundation, networking SDKs for multiplayer functionality, image analysis libraries for color extraction).
 Architecture Design:
