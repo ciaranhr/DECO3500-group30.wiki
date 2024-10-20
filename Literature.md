@@ -1,6 +1,8 @@
 # Description
 This page summarises some of the existing literature relevant to our domain.
 
+# Insights
+
 # The Museum Experience: Mapping the Experience of Fine Art
 [Link](https://onlinelibrary.wiley.com/doi/abs/10.1111/cura.12106?casa_token=RdfT_8lBMyQAAAAA%3ASqpMO3DQY1LivcskY3mhj_8gh2FN4owoDeBtSiya39FMh1rPTJH04QxoXN2MA4Sa6kvixeMd0nYJuQ)
 * 3 different types of museum visitors
