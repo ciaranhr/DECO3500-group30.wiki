@@ -91,5 +91,5 @@ The final design enables users to capture artwork, generate a unique colour-base
 | Responsibilities | Programming, Technical Prototyping implementation  | Conducting user research, prototyping, communication and documentation  | Organise team meetings, prototype design, hardware and Unity implementation  | Creating paper wireframe and mockup, Figma prototype development, documentation  |
 | Role/s | Programming, Github Issue management  | Leader,  user centred design, documentation  | Prototyping, physical computing  | UI/UX design, prototype development  | 
 
-# References
+
 
