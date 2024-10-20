@@ -15,7 +15,10 @@
 # Prototype Link
 [Link to Prototype](https://github.com/ciaranhr/DECO3500-group30)
 
-## To deploy and use the prototype.
+## Instructions
+To deploy and use the prototype:
+### 1. Download/Clone Project Files
+Clone or download the project files from the link.
 
 # Summary
 ## Domain
@@ -46,13 +49,13 @@ The engaging way to share artwork by creating a 3D ball out of the artwork and t
 ## Research & Concept Development
 <img width="1222" alt="Screenshot 2024-10-17 at 16 03 17" src="https://github.com/user-attachments/assets/636a4d24-dd00-4473-81c4-7ddd6bf4fc7e">
 
-User Research: 
+### User Research
 The research focused on how museum visitors engage with art and AR technology, highlighting key preferences and pain points. Visitors expressed a desire for more interactive experiences with the artwork, wanting to engage directly with the pieces rather than passively viewing them. Additionally, many visitors valued the ability to quickly locate friends when separated, emphasizing the importance of social interaction during their museum visit. The app aims to address these needs by offering interactive AR features with artwork and real-time friend location sharing.
 
-Technical Research: 
+### Technical Research 
 The app development involves using Unity for AR features, utilizing Lens Studio for advanced rendering capabilities. Networking technologies enable users to share interactive 3D objects, enhancing collaborative experiences. Image analysis plays a key role in artwork decomposition, allowing the app to break down the visual elements of a piece for deeper user engagement.
 
-Artistic Decomposition and Colour Scheme Generation: 
+### Artistic Decomposition and Colour Scheme Generation
 Artwork decomposition in the app involves analyzing the visual elements of an artwork, such as shapes, colours, and textures. The app captures the artwork through the camera and then uses image analysis algorithms to break down these elements and generate a unique colour palette. This colour palette is then presented to the user, offering insights into the artwork's composition and style. This feature enriches the user experience by helping visitors better understand the visual language of the art and fostering a deeper appreciation of the artist's techniques. It also enables users to explore the artwork's details in a more hands-on manner, aligning with their desire for interactive engagement.
 
 # Design Process
@@ -60,28 +63,28 @@ Artwork decomposition in the app involves analyzing the visual elements of an ar
 <img width="781" alt="Screenshot 2024-10-17 at 16 01 06" src="https://github.com/user-attachments/assets/3dc22295-1410-4cdd-9a7e-01ec707ed6e1">
 
 
-Stage 1: Ideation
+## Stage 1: Ideation
 The initial concept allows users to capture artwork using their phone camera, generating a colour scheme from the captured image. From this, the app creates a 3D object, like a ball, which embodies the colours of the artwork. Social interaction features let users share this 3D ball with friends in the AR environment, encouraging engagement with both the art and each other.
 
 <img width="1323" alt="Screenshot 2024-10-17 at 16 05 20" src="https://github.com/user-attachments/assets/b3156d2c-5323-41e3-9629-e2dee8a88da1">
 
-Stage 2: Wireframing and Prototyping
+## Stage 2: Wireframing and Prototyping
 The app’s UI guides users through key stages: a capture screen for photographing artwork, a display of the generated colour scheme, a screen showing the 3D object creation, and a sharing interface. High-fidelity wireframes in Figma show these flows in detail. Initial low-fidelity prototypes focused on testing the user journey, ensuring intuitive capture, efficient rendering of the 3D ball, and easy sharing.
 
 <img width="895" alt="Screenshot 2024-10-20 at 20 59 57" src="https://github.com/user-attachments/assets/790f37af-782e-4ce5-9f99-38f6f013a73c">
 
-Stage 3: User Interaction Design
+## Stage 3: User Interaction Design
 The app uses the camera to capture artwork, considering aspects like focus, angle, and lighting for clarity. An algorithm decomposes the image, extracting dominant colours, which are then visually represented as a palette for the user. These colours inform the design of a 3D ball, which includes physics-based interactions and materials that reflect the artwork’s aesthetics. Social features allow users to see friends' locations relative to the artwork. Users can "throw" the ball to friends through gestures, with AR visuals showing the interaction and landing spot.
 
 <img width="1000" alt="Screenshot 2024-10-20 at 20 59 36" src="https://github.com/user-attachments/assets/a4a05c43-b2ca-4cec-b73a-b6de4dd2b338">
 
-Stage 4: Technical Development
+## Stage 4: Technical Development
 The app is developed using Unity with AR Foundation, networking SDKs, and image analysis and tracking libraries. An algorithm processes images to extract colour schemes, while Unity renders the 3D ball using the extracted palette. Multiplayer interaction is supported using Photon PUN for seamless object sharing, while location services enhance the social aspect by showing user positions. Challenges like minimizing latency during sharing and ensuring smooth AR rendering were addressed through network optimizations and performance tuning.
 
-Stage 5: Testing & Iteration
+## Stage 5: Testing & Iteration
 User testing was conducted in museum and gallery settings to assess usability and engagement. Feedback was gathered through surveys and observation, focusing on user interactions with the capture process, colour generation, and social sharing features. Iterations followed, improving the accuracy of the colour extraction, streamlining the gesture-based throwing mechanism, and refining how location data was shared and displayed.
 
-Stage 6: Final Prototype & Implementation
+## Stage 6: Final Prototype & Implementation
 The final design enables users to capture artwork, generate a unique colour-based 3D object, and seamlessly share it with friends, complete with location details. The AR experience integrates these features, allowing users to see the ball interact in space and with friends. Multiplayer interactions now provide a smooth and engaging social element, with real-time feedback when users throw or receive the virtual ball, enhancing the museum experience.
 
 
