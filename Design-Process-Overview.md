@@ -30,9 +30,15 @@ The objective of this augmented reality (AR) application is to enhance user enga
 * art enthusiasts who want to engage with artwork in innovative ways.
 
 ## Key Features
-* Artwork decomposition 
-* Colour scheme generation
-* 3D object rendering (ball): Social sharing and interaction with location data
+### Spatially: Museum Heatmap
+Heatmap over art museum floor plan to present visitor numbers throughout the museum. Making visitors aware of which areas are busier and which artworks are popular.
+### Artistically: Artwork Deconstruction
+Users scans artworks which visually breaks down elements such as visual composition, brushstrokes, materials used and details directly on the artwork. Highlights the colour scheme used in the artwork.
+> * Artwork decomposition 
+> * Colour scheme generation
+### Socially: Artwork Sharing
+Engaging way to share artwork by creating a 3D ball out of the artwork and throwing it to a companion, which then appear on their app.
+> * 3D object rendering (ball): Social sharing and interaction with location data
 
 ## Research & Concept Development
 <img width="1222" alt="Screenshot 2024-10-17 at 16 03 17" src="https://github.com/user-attachments/assets/636a4d24-dd00-4473-81c4-7ddd6bf4fc7e">
