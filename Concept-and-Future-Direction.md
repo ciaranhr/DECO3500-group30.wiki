@@ -16,7 +16,9 @@ This feature was added to with suggestions and user interview data. A few people
 
 Technically this is all acheived through image tracking software in built in modern mobile devices. This software is utilised by the application to link to particular works of art (potentially only specific pieces that are identified within the museum) and overlay the information that has been provided by curators. To enable the throughput of information there would need to be infrastructure provided (DB, networking security infrastructure, interfacing software potentially a linked web application) that then allow museum curators and artists to add their input into the application to be applied over art works).
 
-Suggestions from trade-show to include in future might be, a freeze feature over the AR overlay so users could read about art pieces without requiring them to hold up the camera to the art piece as they learn more.
+Suggestions from trade-show to include in future might be:
+* a freeze feature over the AR overlay so users could read about art pieces without requiring them to hold up the camera to the art piece as they learn more.
+* incororating a more interactive composition breakdwon. This might include something like having lines be highlighted in certain places of the artwork which would draw the user to click and find out more information about a particular part of the piece of work. Deconstructions could contain more information in this way
 
 ### Sharing feature
 A feature which was designed for enabling the social aspect of museum navigation. When exploring museums the possibility of where you go and how you navigate with your friends is numerous. Often friends would be moving apart as certain pieces of art are more impactful or drawing the eye more. Fitting in to this aspect of the domain space, the share feature allows for users who do split up and are finding particular pieces of interest, to then share that with their friends within the museum.
