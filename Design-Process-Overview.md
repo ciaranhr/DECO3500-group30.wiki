@@ -103,7 +103,8 @@ The team decided that to build the core function of the artwork deconstruction, 
 
 > Video showing how our interactive prototype works (Click to view video)
 
-[<img width="376" alt="image" src="https://github.com/user-attachments/assets/b148980b-97e9-438b-b743-36288abcf902">] (https://drive.google.com/file/d/12fLZgQu2oTM2rcJdMgUvJiQMSpVWCoaW/view?usp=sharing)
+
+[<img width="376" alt="image" src="https://github.com/user-attachments/assets/b148980b-97e9-438b-b743-36288abcf902">](https://drive.google.com/file/d/12fLZgQu2oTM2rcJdMgUvJiQMSpVWCoaW/view?usp=sharing)
 
 > Simulated 3d sharing features with Figma (Click to view video)
 
