@@ -2,6 +2,10 @@
 This page summarises our takeaways some of the existing literature relevant to our domain.
 
 # Insights
+* Art museums are now visitor focused (Vermeeren et al., 2018)
+* Visiting the art museum is a social and cultural activity (Debenedetti, 2003)
+* There are enthusing, social and contemplative types of visitors that all need to be designed for (Kirchberg & Tröndle, 2015)
+* Technology incorporated such as AR, games, media displays trigger conversation and learnings (Falco & Vassos, 2017)
 
 # The Museum Experience: Mapping the Experience of Fine Art
 [Link](https://onlinelibrary.wiley.com/doi/abs/10.1111/cura.12106?casa_token=RdfT_8lBMyQAAAAA%3ASqpMO3DQY1LivcskY3mhj_8gh2FN4owoDeBtSiya39FMh1rPTJH04QxoXN2MA4Sa6kvixeMd0nYJuQ)
@@ -95,4 +99,3 @@ This page summarises our takeaways some of the existing literature relevant to o
 * The work presented here was motivated by the challenge of designing a generic mobile app which could be used in any large to mid-size art museum, gallery or sculpture park
 * Two player app, both players connected by audio. Maximises social connectivity in the space.
 * Controller and avatar, controller is given options to shape the experience of the avatar
-
