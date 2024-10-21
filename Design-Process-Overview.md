@@ -99,6 +99,8 @@ The team decided that to build the core function of the artwork deconstruction, 
 
 
 ## Stage 7: Final Prototype & User Testing
+[<img width="372" alt="image" src="https://github.com/user-attachments/assets/f783183b-c611-44b8-ba33-3d4120cbaaa4">](https://drive.google.com/file/d/1nk5OTb3Xadd5f3cxTzz-XO0-wf1IX8Hm/view?usp=sharing)
+
 The final interactive prototype allowed users to scan an image of the Mona Lisa and "deconstruct" the artwork by viewing its visual composition overlaid on top of it. The app also provided some textual information on the visual composition and the colour scheme. The heatmap functionality showed a static art museum with a heatmap overlaid. The simulated sharing functionality allowed users to move around an art ball with the artwork. A secondary Figma prototype showed how a person would "throw" a ball to a companion and how the companion would receive it.
 [(High Fidelity Prototype)](https://github.com/ciaranhr/DECO3500-group30/wiki/High-Fidelty-Prototype)
 [(User Testing: Round 2)](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-2)
