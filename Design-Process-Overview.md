@@ -66,12 +66,13 @@ Open ended user interviews focused on how museum visitors engage with art and AR
 
 Observations were conducted at the Queensland Art Gallery and QAGOMA, to understand how art museum goers interact with artwork within the context. Visitors typically take their time to explore and spend time examining details in artwork that interests them. Currently technology such as large screens are not interacted with. [(Observations)](https://github.com/ciaranhr/DECO3500-group30/wiki/Observations)
 
+
 These notes were then grouped into themes and translated into design requirements. [(Design Requirements)](https://github.com/ciaranhr/DECO3500-group30/wiki/Requirements)
 
 ## Stage 2: Ideation
 <img width="1323" alt="Screenshot 2024-10-17 at 16 05 20" src="https://github.com/user-attachments/assets/b3156d2c-5323-41e3-9629-e2dee8a88da1">
 
-> User scenario and storyboard, demonstrating how a user might use app in an art museum
+> User scenario and storyboard, demonstrating how a user might use an app in an art museum and why an AR app at all
 
 Using the design requirements, we ideated on concepts. The initial concept allows users to capture artwork using their phone camera, generating a colour scheme from the captured image. From this, the app creates a 3D object, like a ball, which embodies the colours of the artwork. Social interaction features let users share this 3D ball with friends in the AR environment, encouraging engagement with both the art and each other.
 
