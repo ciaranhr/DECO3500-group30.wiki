@@ -17,4 +17,4 @@ Look through the contents sidebar for our work. →
 
 # Domain
 
-Our domain is enhancing the art museum experience through interactive user led activities.
+Enhancing the art museum experience through interactive user led activities.
