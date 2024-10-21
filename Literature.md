@@ -1,5 +1,5 @@
 # Description
-This page summarises some of the existing literature relevant to our domain.
+This page summarises our takeaways some of the existing literature relevant to our domain.
 
 # Insights
 
