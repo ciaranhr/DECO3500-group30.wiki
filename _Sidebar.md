@@ -11,7 +11,7 @@
 # Design
 
 * [Design Requirements](https://github.com/ciaranhr/DECO3500-group30/wiki/Requirements)
-* [Concept and Future Direction](https://github.com/ciaranhr/DECO3500-group30/wiki/Concept)
+* [Concept and Future Direction](https://github.com/ciaranhr/DECO3500-group30/wiki/Concept-and-Future-Direction)
 
 # Design Process
 * [Literature](https://github.com/ciaranhr/DECO3500-group30/wiki/Literature)
