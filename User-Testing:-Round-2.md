@@ -4,6 +4,7 @@ User testing was run using the high fidelity prototype.
 * [Test 1](#Test-1)
 * [Test 2](#Test-2)
 * [Test 3](#Test-3)
+* [Test 4](#Test-4)
 
 # Insights
 
@@ -106,3 +107,81 @@ User: The scanning part was a little tricky at first—I had to adjust my phone 
 **Interviewer:** Do you have any suggestions for further features or improvements?
 
 **User:** Maybe a guided AR overlay to help with the scanning would make that part easier. It could also be cool if the app gave suggestions on how to interact with the artwork based on the color scheme or composition—like pointing out key details or offering background info.
+
+# Test 2
+1.	Could you please scan an artwork.
+Ok, it's sort of not scanning, ok I've got it. 
+
+2.	Could you please take a look at the visual composition of the scanned artwork.
+Is this it?
+
+3.	Now take a look at the colour scheme.
+
+4.	Could you share the artwork with a friend. 
+So how do I share this?
+
+5.	Could you tell me which area is currently the most popular?
+I'm guessing where it's red?
+
+Debrief
+
+1.	Was there anything you felt you struggled with?
+I found it hard to click the button, they were a bit small.
+
+2.	Did you learn more about the artwork?
+Yes I think I did, it was really interesting.
+
+3.	Which feature did you like the most? Why?
+I think being able to see the visual composition was the most interesting one. You usually don't see that at museums.
+
+4.	Were there any you disliked or don’t think you would use?
+Nothing in particular.
+
+5.	Do you have any suggestions for further features or improvements?
+I wish I could click the colour scheme.
+
+# Test 3
+1.	Could you please scan an artwork.
+
+2.	Could you please take a look at the visual composition of the scanned artwork.
+
+3.	Now take a look at the colour scheme.
+
+4.	Could you share the artwork with a friend. 
+
+5.	Could you tell me which area is currently the most popular?
+
+Debrief
+
+1.	Was there anything you felt you struggled with?
+
+2.	Did you learn more about the artwork?
+
+3.	Which feature did you like the most? Why?
+
+4.	Were there any you disliked or don’t think you would use?
+
+5.	Do you have any suggestions for further features or improvements?
+
+# Test 4
+1.	Could you please scan an artwork.
+
+2.	Could you please take a look at the visual composition of the scanned artwork.
+
+3.	Now take a look at the colour scheme.
+
+4.	Could you share the artwork with a friend. 
+
+5.	Could you tell me which area is currently the most popular?
+
+Debrief
+
+1.	Was there anything you felt you struggled with?
+
+2.	Did you learn more about the artwork?
+
+3.	Which feature did you like the most? Why?
+
+4.	Were there any you disliked or don’t think you would use?
+
+5.	Do you have any suggestions for further features or improvements?
