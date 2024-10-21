@@ -17,8 +17,7 @@
 
 ## Instructions
 To deploy and use the prototype:
-### 1. Download/Clone Project Files
-Clone or download the project files from the link.
+Follow instruction in ReadMe file [ReadMe](https://github.com/ciaranhr/DECO3500-group30/blob/main/README.md)
 
 # Summary
 ## Domain
