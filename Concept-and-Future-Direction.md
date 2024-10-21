@@ -1,4 +1,4 @@
-# Design iterations and ideation of features
+# Design Iterations and Ideation of Features
 
 ### Heat Map
 Initially an idea for providing information to users about the space they are in. The heat map provides information on density of Museum goers in particular locations of the museum. The idea for use would be that users can take that information and adapt it to their individual experience within the museum space as required ie. users head towards a busier section seeking to find more popular works, or quieter sections for a more individual experience.
