@@ -11,7 +11,7 @@
 # Design
 
 * [Design Requirements](https://github.com/ciaranhr/DECO3500-group30/wiki/Requirements)
-* [Concept](https://github.com/ciaranhr/DECO3500-group30/wiki/Concept)
+* [Concept and Future Direction](https://github.com/ciaranhr/DECO3500-group30/wiki/Concept)
 
 # Design Process
 * [Literature](https://github.com/ciaranhr/DECO3500-group30/wiki/Literature)
@@ -24,6 +24,3 @@
 * [User Testing: Round 1](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-1)
 * [User Testing: Round 2](https://github.com/ciaranhr/DECO3500-group30/wiki/User-Testing:-Round-2)
 * [4c. Tradeshow](https://github.com/ciaranhr/DECO3500-group30/wiki/4c.-Tradeshow)
-
-# Future Direction
-* [Future Direction](https://github.com/ciaranhr/DECO3500-group30/wiki/Future-Direction)
