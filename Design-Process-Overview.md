@@ -25,43 +25,49 @@ Clone or download the project files from the link.
 Enhancing the art museum experience through interactive user-led activities.
 
 ## Problem Space
-Our problem space focuses on allowing users to learn more about the artwork they are viewing, allowing for a deeper connection with the artwork and more opportunities for discussion and sharing with companions.
+Prompting exhibit exploration and personalised interaction through visually presented information.
 
 ## Project Introduction
 
-The objective of this augmented reality (AR) application is to enhance user engagement with artwork by providing an interactive and socially immersive experience. The app allows users to capture an artwork via their mobile device, decompose its visual elements, and generate a corresponding colour scheme. This artwork is then utilized to render a three-dimensional (3D) object, such as a ball, which serves as the central medium for interaction. Through the use of AR, users can not only visualize the artwork’s decomposition but also share the 3D object with friends in real-time. The social feature is further augmented by the ability to associate location and artwork information with the shared object, fostering a collaborative and enriched exploration of art. By incorporating elements of social connectivity and interactive 3D modelling, the application transforms the traditional, often solitary, experience of viewing art into a dynamic, shared encounter that engages users on multiple sensory levels. This approach to art engagement promotes deeper artistic appreciation and introduces novel forms of interpersonal interaction within the context of a museum or gallery setting.
+The objective of this augmented reality (AR) application is to enhance user engagement with the art museum, the artwork and their companions  by providing an interactive and socially immersive experience. The app allows users to capture an artwork via their mobile device, deconstruct its visual elements, and generate a corresponding colour scheme. This artwork is then utilised to render a three-dimensional (3D) object, such as a ball, which serves as the central medium for interaction. Through the use of AR, users can not only visualise the artwork’s visual elements but also share the artwork with companions in real-time. The social feature is further augmented by the ability to associate location and artwork information with the shared object, fostering a collaborative and enriched exploration of art. Users are able to view visitor number using a heatmap that shows the busiest and quietest areas of the museum. The application is a unique solution to the problem space by visually providing users with information they can use to personalise their art museum experience. Users can use the app to guide them, while still focusing on the artwork. 
 
 ## Target Audience
-* Museum visitors who seek more technology-based interaction with artworks. 
-* Art enthusiasts who want to engage with artwork in innovative ways.
+Art museum goers
+* People looking to have fun
+* People with cultural curiosity
+* People navigating an unfamiliar space
+* Wide range of tech literacy
 
 ## Key Features
-### Spatially: Museum Heatmap
+### Spatial Exploration: Museum Heatmap
 Heatmap over art museum floor plan to present visitor numbers throughout the museum. Making visitors aware of which areas are busier and which artworks are popular.
-### Artistically: Artwork Deconstruction
+### Artistic Exploration: Artwork Deconstruction
 Users scan artworks that visually breaks down elements such as visual composition, brushstrokes, materials used and details directly on the artwork. Highlights the colour scheme used in the artwork.
 > * Artwork decomposition 
 > * Colour scheme generation
-### Socially: Artwork Sharing
+### Social Exploration: Artwork Sharing
 The engaging way to share artwork by creating a 3D ball out of the artwork and throwing it to a companion, which then appear on their app.
 > * 3D object rendering (ball): Social sharing and interaction with location data
 
 ## Research & Concept Development
 <img width="1222" alt="Screenshot 2024-10-17 at 16 03 17" src="https://github.com/user-attachments/assets/636a4d24-dd00-4473-81c4-7ddd6bf4fc7e">
 
+> Excerpts of user interviews and observations organised into themes to be translated into design requirements
+
 ### User Research
-The research focused on how museum visitors engage with art and AR technology, highlighting key preferences and pain points. Visitors expressed a desire for more interactive experiences with the artwork, wanting to engage directly with the pieces rather than passively viewing them. Additionally, many visitors valued the ability to quickly locate friends when separated, emphasizing the importance of social interaction during their museum visit. The app aims to address these needs by offering interactive AR features with artwork and real-time friend location sharing.
+The research focused on how museum visitors engage with art and AR technology, highlighting key preferences and pain points. Visitors expressed a desire for more interactive experiences with the artwork, wanting to engage directly with the pieces rather than passively viewing them. Additionally, many visitors valued the ability to quickly locate friends when separated, emphasising the importance of social interaction during their museum visit. The app aims to address these needs by offering interactive AR features with artwork and real-time friend location sharing.
 
-### Technical Research 
-The app development involves using Unity for AR features, utilizing Lens Studio for advanced rendering capabilities. Networking technologies enable users to share interactive 3D objects, enhancing collaborative experiences. Image analysis plays a key role in artwork decomposition, allowing the app to break down the visual elements of a piece for deeper user engagement.
+### Technical Development
+The app was developed using Unity AR using the AR Foundation framework and its image tracking component. The core feature of artwork deconstruction was functional, while the heatmap feature was simulated.
 
-### Artistic Decomposition and Colour Scheme Generation
-Artwork decomposition in the app involves analyzing the visual elements of an artwork, such as shapes, colours, and textures. The app captures the artwork through the camera and then uses image analysis algorithms to break down these elements and generate a unique colour palette. This colour palette is then presented to the user, offering insights into the artwork's composition and style. This feature enriches the user experience by helping visitors better understand the visual language of the art and fostering a deeper appreciation of the artist's techniques. It also enables users to explore the artwork's details in a more hands-on manner, aligning with their desire for interactive engagement.
+### Artistic Deconstruction
+Artwork deconstruction in the app involves overlaying and emphasising the visual elements of an artwork, such as shapes, colours, and textures. The app captures the artwork through the camera and then uses image tracking to overlay chosen visual elements on top of the artwork. Buttons on top the artwork allow users to toggle the different visual elements. This feature enriches the user experience by helping visitors better understand the visual language of the art and fostering a deeper appreciation of the artist's techniques. It also enables users to explore the artwork's details in a more hands-on manner, aligning with their desire for interactive engagement.
 
 # Design Process
 
 <img width="781" alt="Screenshot 2024-10-17 at 16 01 06" src="https://github.com/user-attachments/assets/3dc22295-1410-4cdd-9a7e-01ec707ed6e1">
 
+> Team workflow
 
 ## Stage 1: Ideation
 The initial concept allows users to capture artwork using their phone camera, generating a colour scheme from the captured image. From this, the app creates a 3D object, like a ball, which embodies the colours of the artwork. Social interaction features let users share this 3D ball with friends in the AR environment, encouraging engagement with both the art and each other.
