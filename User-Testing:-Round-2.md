@@ -151,46 +151,35 @@ I wish I could click the colour scheme.
 
 # Test 3
 1.	Could you please scan an artwork.
+Can I just scan from here?
 
 2.	Could you please take a look at the visual composition of the scanned artwork.
+Is it this here?
 
 3.	Now take a look at the colour scheme.
+Oh can I click this? Oh so they don't do anything.
 
 4.	Could you share the artwork with a friend. 
+So what do I do with the ball? Oh I can drag it.
 
 5.	Could you tell me which area is currently the most popular?
+I'm guessing over here by the artwork.
 
 Debrief
 
 1.	Was there anything you felt you struggled with?
+Nothing, it was all really easy to use.
 
 2.	Did you learn more about the artwork?
+Yes, just some information on the colour scheme.
 
 3.	Which feature did you like the most? Why?
+Probably the fact that it showed up over the artwork, you usually just read the info plaque, and have to find it yourself, but it's cool that it's overlaid.
 
 4.	Were there any you disliked or don’t think you would use?
+Nothing in particular.
 
 5.	Do you have any suggestions for further features or improvements?
+Maybe language translation? Art museums have so many tourist and I've been to museums overseas that don't translate their information.
 
 # Test 4
-1.	Could you please scan an artwork.
-
-2.	Could you please take a look at the visual composition of the scanned artwork.
-
-3.	Now take a look at the colour scheme.
-
-4.	Could you share the artwork with a friend. 
-
-5.	Could you tell me which area is currently the most popular?
-
-Debrief
-
-1.	Was there anything you felt you struggled with?
-
-2.	Did you learn more about the artwork?
-
-3.	Which feature did you like the most? Why?
-
-4.	Were there any you disliked or don’t think you would use?
-
-5.	Do you have any suggestions for further features or improvements?
