@@ -7,6 +7,11 @@ User testing was run using the high fidelity prototype.
 * [Test 4](#Test-4)
 
 # Insights
+* The composition overlay could have been more obvious, maybe darker less transparent lines
+* size of buttons: adjust to make them easier to click, also the colour informtion looks clickable because they are the same size as the buttons on the overlay
+* visual composition was enjoyable for users to explore, and users found they learnt from it
+* more information can be provided for navigation within the share functionality
+* composition information could potentially have the ability for further information depth if some people are more interested
 
 
 # Testing Protocol
