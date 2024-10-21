@@ -4,6 +4,7 @@ User testing was run using the low fidelity prototype.
 * [Test 1](#Test-1)
 * [Test 2](#Test-2)
 * [Test 3](#Test-3)
+* [Test 4](#Test-4)
 
 # Insights
 * Artwork should be the focus
@@ -232,3 +233,51 @@ The colour palette thing seemed inappropriate for photo realistically rendered a
 **5. Do you have any suggestions for further features or improvements?**
 
 I wish I could see more information about artwork while I am using this app. You could do AR artists painting or sculpting or whatever in the app.
+
+# Test 4
+**1.	Could you please scan an artwork.**
+
+”Ok, I'll press the camera button”
+
+**2.	Could you please take a look at the visual composition of the scanned artwork.**
+
+”I'll try using these buttons here.”
+
+**3.	Now take a look at the colour scheme.**
+
+“Oh, so what should I do with this.”
+
+**4.	Could you share the artwork with a friend. **
+
+“What do I do with this ball? Ok so if I throw it"
+
+
+**5.	Could you tell me which artwork/area is currently the most popular?**
+
+“I guess that red area would probably be the busiest.”
+
+
+**Debrief**
+
+Thanks for completing the tasks! Now I’d like you to answer some debrief questions.
+
+
+**1.	Was there anything you felt you struggled with?**
+
+It was hard because I didn't really know what I was doing. I've never thrown a ball to share artwork or anything before. I think some instructions or videos would be helpful. 
+
+**2.	Did you learn more about the artwork?**
+
+Yep, I've learnt about the golden ratio. 
+
+**3.	Which feature did you like the most? Why?**
+
+Decomposition. I don't think I would have know stuff like that and museums don't really show that either. 
+
+**4.	Were there any you disliked or don’t think you would use?**
+
+I don't really know what I would use the colour scheme for. But the other features I think I would use. 
+
+**5.	Do you have any suggestions for further features or improvements?**
+
+If I could navigate to where my friend is when they send the ball would be pretty cool.
