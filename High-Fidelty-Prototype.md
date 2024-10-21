@@ -18,4 +18,21 @@ Using Unity and the AR Foundation framework, a interactive prototype was created
 
 > Simulated 3d sharing features - receiving a shared artwork (Click to view video)
 
-https://www.figma.com/design/FkjdS7nWHsEjxcPvdTjKTd/Art-Museum-AR?node-id=169-14&t=XUmMycM3FjZtC8I6-1 
+## Accessing Simulated Figma Prototype
+
+To access the simulated Figma prototype:
+
+### Sharing an Artwork
+To view the flow for sharing an artwork.
+
+1. Access this link: [Figma Prototype - Sharing an artwork](https://www.figma.com/proto/FkjdS7nWHsEjxcPvdTjKTd/Art-Museum-AR?node-id=169-14&starting-point-node-id=169%3A14)
+
+2. Interact with the elements as you would on a phone.
+
+### Receiving an artwork
+To view the flow when a companion has shared an artwork with you.
+
+1. Access this link: [Figma Prototype - Receiving a shared artwork](https://www.figma.com/proto/FkjdS7nWHsEjxcPvdTjKTd/Art-Museum-AR?node-id=169-172&starting-point-node-id=169%3A146)
+
+2. Interact with the elements as you would on a phone.
+
