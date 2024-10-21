@@ -183,3 +183,34 @@ Nothing in particular.
 Maybe language translation? Art museums have so many tourist and I've been to museums overseas that don't translate their information.
 
 # Test 4
+For today’s testing, I’d like you to complete some tasks. Feel free to ask questions if you need but try to figure things out by yourself/selves if possible. Please make sure to speak aloud any thoughts you have while completing these tasks.
+
+Okay sure thing, [moves phone around for 2 seconds than scans over the image without much confusion]
+ 
+Okay I'll select visual composition on the screen here, ah so it's already on visual composition. I see it has some information at the bottom of the artwork. Is there anything else on the
+screen here. Oh theres some lines overlayed I couldn't quite see those
+
+I'll click colour scheme now. Ah okay the screen updated over the image. I can see the colours at the bottom. I'll try to click those. Hmm okay those aren't clickable.
+
+Okay I'll go to the share button now. I see that there is now a ball here, what can i do with that? Oh okay can I throw that ball to a friend. The ball is tracking really well to my finger.
+
+I think where it is red would be the most busy.
+
+Debrief
+
+Thanks for completing the tasks! Now I’d like you to answer some debrief questions.
+
+Was there anything you felt you struggled with?
+It wasn't really that clear how to send the ball to a friend I wasn't entirely sure of that. Otherwise navigating was quite straightforward.
+
+Did you learn more about the artwork?
+I learnt a little bit about the artwork although there wasn't much detail there
+
+Which feature did you like the most? Why?
+I thought the ball was very satisfying to drag around.
+
+Were there any you disliked or don’t think you would use?
+I don't think I would use the colour scheme that much. It didn't really have much information on it and there wasn't anything further to interact with.
+
+Do you have any suggestions for further features or improvements?
+Maybe further interactions for the colour scheme page. Also you could make the lines on the decomposition appear stronger
